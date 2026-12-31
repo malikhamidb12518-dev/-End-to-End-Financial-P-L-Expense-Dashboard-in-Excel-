@@ -1,4 +1,4 @@
-# Power-Query-Pivot-Tables-Slicers-Uncovering-Why-7-849-Customers-Left
+
 #End-to-End Financial P&L & Expense Dashboard in Excel 📊
 
 Turning raw sales and shipping records into decision-ready margins doesn’t always require external BI tools. In this Global Superstore project, I built a complete P&L and expense workflow inside Microsoft Excel—by Hamid Mehmood.
